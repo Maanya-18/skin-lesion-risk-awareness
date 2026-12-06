@@ -1,4 +1,4 @@
-# DermaAware — AI Skin Lesion Risk Awareness Prototype
+# SKIN GUARD — AI Skin Lesion Risk Awareness Prototype
 
 A student project prototype combining:
 - HAM10000-based seven-class image classification
