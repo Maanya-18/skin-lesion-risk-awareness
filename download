@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+data/*.db
+data/HAM10000_metadata.csv
+data/images/
+data/HAM10000_images/
+model/*.keras
+model/*.h5
+.DS_Store
